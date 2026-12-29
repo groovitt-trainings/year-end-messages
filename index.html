@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090d20">
+<title>A Little Something for Me ✨</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
+:root{--bg:#080c1b;--panel:rgba(21,28,56,.76);--line:rgba(255,255,255,.13);--gold:#f2cf8b;--cream:#fff5df;--muted:#b8bfd5;--pink:#f3a8c5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--cream);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 15% 8%,#29345f 0,transparent 34%),radial-gradient(ellipse at 85% 35%,#382449 0,transparent 32%),linear-gradient(160deg,#080c1b,#11152c 55%,#090d20);min-height:100vh;overflow-x:hidden}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff5d8;opacity:.6;animation:twinkle 3s infinite ease-in-out}.star:nth-child(3n){animation-delay:1s}.star:nth-child(4n){background:#f2cf8b}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7)}50%{opacity:1;transform:scale(1.5)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}@keyframes glow{0%,100%{box-shadow:0 0 18px #f2cf8b22}50%{box-shadow:0 0 38px #f2cf8b55}}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:24px 18px 70px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.music{border:1px solid var(--line);background:#ffffff0b;color:var(--cream);border-radius:99px;padding:9px 13px;font:inherit;font-size:12px;cursor:pointer}
+.hero{text-align:center;padding:74px 10px 48px;animation:rise .9s both}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.24em;text-transform:uppercase}.hero h1{font:600 clamp(42px,8vw,76px)/1.04 'Playfair Display',serif;margin:18px auto 16px;max-width:760px}.hero h1 em{color:var(--gold);font-weight:500}.hero p{max-width:620px;margin:0 auto;color:var(--muted);line-height:1.85;font-size:16px}.orb{width:74px;height:74px;border:1px solid #f2cf8b66;border-radius:50%;margin:0 auto 23px;display:grid;place-items:center;font-size:29px;animation:float 4s ease-in-out infinite,glow 4s infinite}
+.btn{border:0;border-radius:999px;padding:14px 22px;background:linear-gradient(120deg,#f4d99f,#dcae69);color:#1a1830;font:700 14px 'DM Sans';cursor:pointer;box-shadow:0 8px 30px #e4bc7740;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.secondary{background:#ffffff0d;border:1px solid var(--line);color:var(--cream);box-shadow:none}.hero .btn{margin-top:28px}
+.section{margin:26px 0;padding:28px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(16px);border-radius:24px;box-shadow:0 18px 60px #0002;animation:rise .7s both}.section h2{font:600 29px 'Playfair Display';margin:0 0 8px}.sub{color:var(--muted);font-size:14px;line-height:1.7;margin:0 0 22px}.tag{color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
+label{display:block;font-size:13px;color:#e7e4ed;margin:16px 0 8px}input,textarea,select{width:100%;border:1px solid #ffffff25;border-radius:13px;padding:13px 14px;background:#090f25;color:#fff5df;font:14px 'DM Sans';outline:none}input:focus,textarea:focus,select:focus{border-color:#f2cf8b99;box-shadow:0 0 0 3px #f2cf8b17}textarea{min-height:115px;resize:vertical}input::placeholder,textarea::placeholder{color:#7f89a8}.choices{display:flex;flex-wrap:wrap;gap:9px}.choice{border:1px solid var(--line);border-radius:999px;padding:10px 14px;color:var(--muted);background:#ffffff08;font-size:13px;cursor:pointer}.choice.active{border-color:var(--gold);color:var(--gold);background:#f2cf8b14}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.question{padding:16px;border-radius:16px;background:#ffffff08;border:1px solid #ffffff10}.question p{margin:0 0 10px;font:500 17px 'Playfair Display';line-height:1.45}.question small{color:var(--muted)}.jar{min-height:150px;border:1px dashed #f2cf8b66;border-radius:18px;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(circle,#f2cf8b12,transparent 70%)}.jar-icon{font-size:46px;animation:float 3s infinite}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.note{font-size:12px;color:var(--muted);line-height:1.6}.status{margin-top:14px;font-size:13px;color:var(--gold);min-height:20px}.footer{text-align:center;color:#8992ad;font-size:12px;padding:32px 10px}.letter{font:italic 18px/1.9 'Playfair Display';color:#f7e9d0}.hidden{display:none!important}.confetti{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:fall 3s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:0}}
+@media(max-width:640px){main{padding:18px 13px 48px}.hero{padding:58px 5px 35px}.section{padding:21px 17px;border-radius:19px}.grid{grid-template-columns:1fr}.hero p{font-size:14px}.section h2{font-size:26px}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main>
+  <div class="topbar"><div class="brand">✦ a little space to say something</div><button class="music" id="musicBtn" type="button">♫ Play soft ambience</button></div>
+  <header class="hero" id="home">
+    <div class="orb">✉</div><div class="eyebrow">A small pause before a new chapter</div>
+    <h1>A Little <em>Something</em><br>for Me</h1>
+    <p>As the year comes to a close, I just wanted to make a little space for your words. A memory, a wish, a thank-you, a confession, a laugh—or anything that's on your mind. Share as much or as little as you like.</p>
+    <button class="btn" onclick="document.getElementById('message').scrollIntoView({behavior:'smooth'})">Leave a little note ✨</button>
+  </header>
+
+  <section class="section">
+    <div class="tag">A note from me</div><h2>First, thank you.</h2>
+    <p class="letter">To everyone who crossed my path this year—whether we spoke every day, shared a moment, worked together, laughed, learned, or simply stayed connected from a distance: thank you. You have been part of my story in one way or another, and I’m grateful for that. There’s no perfect thing to write here. Just be yourself. Your words are welcome, and your honesty is appreciated.</p>
+    <p class="note">Take a breath, get comfortable, and leave a little piece of your thoughts if you feel like it. ❤️</p>
+  </section>
+
+  <section class="section" id="message">
+    <div class="tag">01 · Your words</div><h2>Is there something you'd like to tell me?</h2><p class="sub">It can be heartfelt, funny, random, thoughtful, or something you've never said out loud. You choose whether to attach your name.</p>
+    <label>How would you like to share?</label>
+    <div class="choices" id="identityChoices"><button class="choice active" data-value="anonymous">🕊️ Keep me anonymous</button><button class="choice" data-value="named">🙂 Share my name</button></div>
+    <div id="nameWrap" class="hidden"><label for="senderName">Your name (optional)</label><input id="senderName" maxlength="80" placeholder="What should I call you?"></div>
+    <label for="mainMessage">Your message</label><textarea id="mainMessage" maxlength="4000" placeholder="Whatever is in your heart..."></textarea>
+    <p class="note">Please don't include passwords, private account details, or information you wouldn't want stored in a message.</p>
+    <button class="btn" id="sendMessage">Send my message ✨</button><div class="status" id="messageStatus" role="status"></div>
+  </section>
+
+  <section class="section">
+    <div class="tag">02 · A little nostalgia</div><h2>Let's rewind for a moment.</h2><p class="sub">Answer any question that brings a memory to mind. You can leave any of them blank.</p>
+    <div class="grid">
+      <div class="question"><p>What's one memory with me that makes you smile?</p><textarea id="memory1" placeholder="A moment I'll remember..."></textarea></div>
+      <div class="question"><p>Describe me in three words.</p><textarea id="memory2" placeholder="Three words would be..."></textarea></div>
+      <div class="question"><p>What's something you wish we'd done together?</p><textarea id="memory3" placeholder="We should have..."></textarea></div>
+      <div class="question"><p>What's one thing you appreciate about me?</p><textarea id="memory4" placeholder="One thing I appreciate..."></textarea></div>
+    </div>
+    <label for="memoryName">Name (optional)</label><input id="memoryName" maxlength="80" placeholder="Leave blank to stay anonymous">
+    <button class="btn" id="sendMemories" style="margin-top:16px">Send my memories 💫</button><div class="status" id="memoryStatus" role="status"></div>
+  </section>
+
+  <section class="section">
+    <div class="tag">03 · The wishing jar</div><h2>Drop a little wish into the jar.</h2><p class="sub">A kind thought, a hope for the world, a tiny reminder—or a wish you'd like me to carry into the new year.</p>
+    <div class="jar"><div><div class="jar-icon">🏺</div><div>Every kind word adds a little light.</div></div></div>
+    <label for="jarWish">Your wish for the jar</label><textarea id="jarWish" maxlength="1200" placeholder="I wish that..."></textarea>
+    <label for="jarName">Name (optional)</label><input id="jarName" maxlength="80" placeholder="Anonymous is perfectly okay">
+    <button class="btn" id="sendWish" style="margin-top:16px">Add my wish ✨</button><div class="status" id="wishStatus" role="status"></div>
+  </section>
+
+  <section class="section">
+    <div class="tag">04 · A new chapter</div><h2>A wish for my 2027?</h2><p class="sub">What do you hope the coming year brings me? A little advice, a bold prediction, or a simple wish is perfect.</p>
+    <div class="choices" id="rapidChoices">
+      <button class="choice" data-prompt="One thing you should try in 2027:">🌱 Something to try</button>
+      <button class="choice" data-prompt="One adventure you should have in 2027:">🧭 An adventure</button>
+      <button class="choice" data-prompt="One thing I hope you never forget:">💛 A reminder</button>
+      <button class="choice" data-prompt="My prediction for your 2027:">🔮 A prediction</button>
+    </div>
+    <label for="yearWish">Your message for my 2027</label><textarea id="yearWish" maxlength="1500" placeholder="In 2027, I hope you..."></textarea>
+    <label for="yearName">Name (optional)</label><input id="yearName" maxlength="80" placeholder="Your name, or leave it blank">
+    <button class="btn" id="sendYearWish" style="margin-top:16px">Send a little hope 🌟</button><div class="status" id="yearStatus" role="status"></div>
+  </section>
+
+  <section class="section">
+    <div class="tag">05 · One last thing</div><h2>Anything else? The floor is yours.</h2><p class="sub">A secret you've been keeping, an honest suggestion, a joke, a thank-you, or just a hello. This space is yours.</p>
+    <label for="extraMessage">Your anything-and-everything note</label><textarea id="extraMessage" maxlength="3000" placeholder="One more thing I want to say..."></textarea>
+    <label for="extraName">Name (optional)</label><input id="extraName" maxlength="80" placeholder="Who is this from? (optional)">
+    <button class="btn" id="sendExtra" style="margin-top:16px">Send my note 💌</button><div class="status" id="extraStatus" role="status"></div>
+  </section>
+
+  <section class="section" style="text-align:center">
+    <div class="orb">♡</div><h2>Thank you for being here.</h2><p class="sub">Whether you left a message or simply stopped by, I'm glad you did. May the next chapter bring you gentleness, courage, laughter, and beautiful surprises.</p><div style="font:italic 19px 'Playfair Display';color:var(--gold)">With gratitude, always.</div>
+  </section>
+  <div class="footer">Made with a little gratitude and a lot of stardust ✦</div>
+</main>
+<script>
+// Add your deployed Google Apps Script Web App URL here after setup.
+const SUBMISSION_ENDPOINT = "https://script.google.com/macros/s/AKfycbwsI3N03RMaY2_F1dygEEwUOrvJ4vwozu1zMoGWhWqXM_xHwjP124MC_69Hta-qNBeNaw/exec";
+const stars=document.getElementById('stars');
+for(let i=0;i<95;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=(Math.random()*4)+'s';s.style.opacity=(.2+Math.random()*.7);stars.appendChild(s)}
+let identity='anonymous';
+document.querySelectorAll('#identityChoices .choice').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#identityChoices .choice').forEach(x=>x.classList.remove('active'));b.classList.add('active');identity=b.dataset.value;document.getElementById('nameWrap').classList.toggle('hidden',identity!=='named')}));
+document.querySelectorAll('#rapidChoices .choice').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('#rapidChoices .choice').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('yearWish').value=b.dataset.prompt+' '}));
+async function submit(payload,statusId,buttonId){const status=document.getElementById(statusId),btn=document.getElementById(buttonId);if(!SUBMISSION_ENDPOINT.startsWith('https://script.google.com/')){status.textContent='Almost ready! Add your Google Apps Script Web App URL in index.html, then publish the site.';return}btn.disabled=true;btn.style.opacity='.6';status.textContent='Sending your note…';payload.kind=payload.kind||'message';payload.website='';payload.clientTime=new Date().toISOString();try{await fetch(SUBMISSION_ENDPOINT,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});status.textContent='Thank you. Your note has been sent into the wishing universe ✨';confetti();}catch(e){status.textContent='Something went wrong. Please try again in a moment.';btn.disabled=false;btn.style.opacity='1';}}
+function confetti(){const symbols=['✦','♡','✧','✿','✨'];for(let i=0;i<24;i++){let e=document.createElement('span');e.className='confetti';e.textContent=symbols[Math.floor(Math.random()*symbols.length)];e.style.left=Math.random()*100+'vw';e.style.color=['#f2cf8b','#f3a8c5','#fff5df'][i%3];e.style.fontSize=(12+Math.random()*18)+'px';e.style.animationDuration=(2+Math.random()*2)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),4500)}}
+document.getElementById('sendMessage').onclick=()=>{let msg=document.getElementById('mainMessage').value.trim();if(!msg){document.getElementById('messageStatus').textContent='Write a little something first.';return}submit({kind:'message',identity,name:identity==='named'?document.getElementById('senderName').value.trim():'',message:msg},'messageStatus','sendMessage')};
+document.getElementById('sendMemories').onclick=()=>{let a=['memory1','memory2','memory3','memory4'].map(id=>document.getElementById(id).value.trim());if(!a.some(Boolean)){document.getElementById('memoryStatus').textContent='Add at least one memory or thought.';return}submit({kind:'memories',name:document.getElementById('memoryName').value.trim(),answers:a},'memoryStatus','sendMemories')};
+document.getElementById('sendWish').onclick=()=>{let w=document.getElementById('jarWish').value.trim();if(!w){document.getElementById('wishStatus').textContent='Add a wish before placing it in the jar.';return}submit({kind:'wishing_jar',name:document.getElementById('jarName').value.trim(),wish:w},'wishStatus','sendWish')};
+document.getElementById('sendYearWish').onclick=()=>{let w=document.getElementById('yearWish').value.trim();if(!w){document.getElementById('yearStatus').textContent='Add a wish or prediction for 2027.';return}submit({kind:'year_2027',name:document.getElementById('yearName').value.trim(),wish:w},'yearStatus','sendYearWish')};
+document.getElementById('sendExtra').onclick=()=>{let w=document.getElementById('extraMessage').value.trim();if(!w){document.getElementById('extraStatus').textContent='Write something before sending.';return}submit({kind:'anything_else',name:document.getElementById('extraName').value.trim(),message:w},'extraStatus','sendExtra')};
+// Gentle synthesized ambient tones; no external audio file or autoplay.
+let audioCtx=null,oscillators=[],playing=false;
+document.getElementById('musicBtn').onclick=async()=>{const b=document.getElementById('musicBtn');if(!playing){audioCtx=new (window.AudioContext||window.webkitAudioContext)();[220,277.18,329.63].forEach((f,i)=>{let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=f;g.gain.value=.012/(i+1);o.connect(g);g.connect(audioCtx.destination);o.start();oscillators.push(o)});playing=true;b.textContent='♫ Pause ambience'}else{oscillators.forEach(o=>{try{o.stop()}catch(e){}});oscillators=[];if(audioCtx)audioCtx.close();audioCtx=null;playing=false;b.textContent='♫ Play soft ambience'}};
+</script>
+</body></html>
