@@ -15,7 +15,7 @@ main{position:relative;z-index:1;max-width:900px;margin:auto;padding:24px 18px 7
 .hero{text-align:center;padding:74px 10px 48px;animation:rise .9s both}.eyebrow{color:var(--gold);font-size:12px;letter-spacing:.24em;text-transform:uppercase}.hero h1{font:600 clamp(42px,8vw,76px)/1.04 'Playfair Display',serif;margin:18px auto 16px;max-width:760px}.hero h1 em{color:var(--gold);font-weight:500}.hero p{max-width:620px;margin:0 auto;color:var(--muted);line-height:1.85;font-size:16px}.orb{width:74px;height:74px;border:1px solid #f2cf8b66;border-radius:50%;margin:0 auto 23px;display:grid;place-items:center;font-size:29px;animation:float 4s ease-in-out infinite,glow 4s infinite}
 .btn{border:0;border-radius:999px;padding:14px 22px;background:linear-gradient(120deg,#f4d99f,#dcae69);color:#1a1830;font:700 14px 'DM Sans';cursor:pointer;box-shadow:0 8px 30px #e4bc7740;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.secondary{background:#ffffff0d;border:1px solid var(--line);color:var(--cream);box-shadow:none}.hero .btn{margin-top:28px}
 .section{margin:26px 0;padding:28px;border:1px solid var(--line);background:var(--panel);backdrop-filter:blur(16px);border-radius:24px;box-shadow:0 18px 60px #0002;animation:rise .7s both}.section h2{font:600 29px 'Playfair Display';margin:0 0 8px}.sub{color:var(--muted);font-size:14px;line-height:1.7;margin:0 0 22px}.tag{color:var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:10px}
-label{display:block;font-size:13px;color:#e7e4ed;margin:16px 0 8px}input,textarea,select{width:100%;border:1px solid #ffffff25;border-radius:13px;padding:13px 14px;background:#090f25;color:#fff5df;font:14px 'DM Sans';outline:none}input:focus,textarea:focus,select:focus{border-color:#f2cf8b99;box-shadow:0 0 0 3px #f2cf8b17}textarea{min-height:115px;resize:vertical}input::placeholder,textarea::placeholder{color:#7f89a8}.choices{display:flex;flex-wrap:wrap;gap:9px}.choice{border:1px solid var(--line);border-radius:999px;padding:10px 14px;color:var(--muted);background:#ffffff08;font-size:13px;cursor:pointer}.choice.active{border-color:var(--gold);color:var(--gold);background:#f2cf8b14}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.question{padding:16px;border-radius:16px;background:#ffffff08;border:1px solid #ffffff10}.question p{margin:0 0 10px;font:500 17px 'Playfair Display';line-height:1.45}.question small{color:var(--muted)}.jar{min-height:150px;border:1px dashed #f2cf8b66;border-radius:18px;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(circle,#f2cf8b12,transparent 70%)}.jar-icon{font-size:46px;animation:float 3s infinite}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.note{font-size:12px;color:var(--muted);line-height:1.6}.status{margin-top:14px;font-size:13px;color:var(--gold);min-height:20px}.footer{text-align:center;color:#8992ad;font-size:12px;padding:32px 10px}.letter{font:italic 18px/1.9 'Playfair Display';color:#f7e9d0}.hidden{display:none!important}.confetti{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:fall 3s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:0}}
+label{display:block;font-size:13px;color:#e7e4ed;margin:16px 0 8px}input,textarea,select{width:100%;border:1px solid #ffffff25;border-radius:13px;padding:13px 14px;background:#090f25;color:#fff5df;font:14px 'DM Sans';outline:none}input:focus,textarea:focus,select:focus{border-color:#f2cf8b99;box-shadow:0 0 0 3px #f2cf8b17}textarea{min-height:115px;resize:vertical}input::placeholder,textarea::placeholder{color:#7f89a8}.choices{display:flex;flex-wrap:wrap;gap:9px}.choice{border:1px solid var(--line);border-radius:999px;padding:10px 14px;color:var(--muted);background:#ffffff08;font-size:13px;cursor:pointer}.choice.active{border-color:var(--gold);color:var(--gold);background:#f2cf8b14}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.question{padding:16px;border-radius:16px;background:#ffffff08;border:1px solid #ffffff10}.question p{margin:0 0 10px;font:500 17px 'Playfair Display';line-height:1.45}.question small{color:var(--muted)}.jar{min-height:150px;border:1px dashed #f2cf8b66;border-radius:18px;display:grid;place-items:center;text-align:center;padding:20px;background:radial-gradient(circle,#f2cf8b12,transparent 70%)}.jar-icon{font-size:46px;animation:float 3s infinite}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.note{font-size:12px;color:var(--muted);line-height:1.6}.status{margin-top:14px;font-size:13px;color:var(--gold);min-height:20px}.footer{text-align:center;color:#8992ad;font-size:12px;padding:32px 10px}.letter{font:italic 18px/1.9 'Playfair Display';color:#f7e9d0}.hidden{display:none!important}.section button[id^='send']:not(#sendAll){display:none!important}.section label[for='memoryName'],.section #memoryName,.section label[for='jarName'],.section #jarName,.section label[for='yearName'],.section #yearName,.section label[for='extraName'],.section #extraName{display:none!important}.confetti{position:fixed;top:-20px;z-index:5;pointer-events:none;animation:fall 3s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(700deg);opacity:0}}
 @media(max-width:640px){main{padding:18px 13px 48px}.hero{padding:58px 5px 35px}.section{padding:21px 17px;border-radius:19px}.grid{grid-template-columns:1fr}.hero p{font-size:14px}.section h2{font-size:26px}}
 </style>
 </head>
@@ -89,6 +89,16 @@ label{display:block;font-size:13px;color:#e7e4ed;margin:16px 0 8px}input,textare
   <section class="section" style="text-align:center">
     <div class="orb">♡</div><h2>Thank you for being here.</h2><p class="sub">Whether you left a message or simply stopped by, I'm glad you did. May the next chapter bring you gentleness, courage, laughter, and beautiful surprises.</p><div style="font:italic 19px 'Playfair Display';color:var(--gold)">With gratitude, always.</div>
   </section>
+  <section class="section" id="finalSubmit" style="text-align:center">
+    <div class="tag">One little bundle</div>
+    <h2>Ready to send your thoughts?</h2>
+    <p class="sub">You can answer any of the questions above. Everything you choose to share will be sent together as one response, so it is easy for me to read your whole message in one place.</p>
+    <label for="sharedName" style="text-align:left">Your name (optional)</label>
+    <input id="sharedName" maxlength="80" placeholder="Leave blank to stay anonymous" style="max-width:480px;margin:0 auto 18px">
+    <button class="btn" id="sendAll">Send everything together 💌</button>
+    <div class="status" id="allStatus" role="status"></div>
+    <p class="note">One submission = one row in the private response sheet. You can leave any question blank.</p>
+  </section>
   <div class="footer">Made with a little gratitude and a lot of stardust ✦</div>
 </main>
 <script>
@@ -106,6 +116,35 @@ document.getElementById('sendMemories').onclick=()=>{let a=['memory1','memory2',
 document.getElementById('sendWish').onclick=()=>{let w=document.getElementById('jarWish').value.trim();if(!w){document.getElementById('wishStatus').textContent='Add a wish before placing it in the jar.';return}submit({kind:'wishing_jar',name:document.getElementById('jarName').value.trim(),wish:w},'wishStatus','sendWish')};
 document.getElementById('sendYearWish').onclick=()=>{let w=document.getElementById('yearWish').value.trim();if(!w){document.getElementById('yearStatus').textContent='Add a wish or prediction for 2027.';return}submit({kind:'year_2027',name:document.getElementById('yearName').value.trim(),wish:w},'yearStatus','sendYearWish')};
 document.getElementById('sendExtra').onclick=()=>{let w=document.getElementById('extraMessage').value.trim();if(!w){document.getElementById('extraStatus').textContent='Write something before sending.';return}submit({kind:'anything_else',name:document.getElementById('extraName').value.trim(),message:w},'extraStatus','sendExtra')};
+// One combined response per visitor: one submit creates one spreadsheet row.
+document.getElementById('sendAll').onclick = () => {
+  const name = document.getElementById('sharedName').value.trim();
+  const mainMessage = document.getElementById('mainMessage').value.trim();
+  const memories = ['memory1','memory2','memory3','memory4']
+    .map(id => document.getElementById(id).value.trim());
+  const jarWish = document.getElementById('jarWish').value.trim();
+  const yearWish = document.getElementById('yearWish').value.trim();
+  const extra = document.getElementById('extraMessage').value.trim();
+
+  if (!mainMessage && !memories.some(Boolean) && !jarWish && !yearWish && !extra) {
+    document.getElementById('allStatus').textContent =
+      'Please write at least one message, memory or wish before sending.';
+    return;
+  }
+
+  const chosenIdentity = identity === 'named' && name ? 'named' : 'anonymous';
+  submit({
+    kind: 'complete_response',
+    identity: chosenIdentity,
+    name: chosenIdentity === 'named' ? name : '',
+    message: mainMessage,
+    answers: memories,
+    jarWish,
+    yearWish,
+    extra
+  }, 'allStatus', 'sendAll');
+};
+
 // Gentle synthesized ambient tones; no external audio file or autoplay.
 let audioCtx=null,oscillators=[],playing=false;
 document.getElementById('musicBtn').onclick=async()=>{const b=document.getElementById('musicBtn');if(!playing){audioCtx=new (window.AudioContext||window.webkitAudioContext)();[220,277.18,329.63].forEach((f,i)=>{let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=f;g.gain.value=.012/(i+1);o.connect(g);g.connect(audioCtx.destination);o.start();oscillators.push(o)});playing=true;b.textContent='♫ Pause ambience'}else{oscillators.forEach(o=>{try{o.stop()}catch(e){}});oscillators=[];if(audioCtx)audioCtx.close();audioCtx=null;playing=false;b.textContent='♫ Play soft ambience'}};
